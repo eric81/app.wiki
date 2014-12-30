@@ -15,6 +15,8 @@ Welcome to the app wiki!
 1. b
 1. c
 
+<http://www.news.cn>
+
 > dd
 `System.out`
 
