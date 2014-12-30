@@ -6,7 +6,7 @@ Welcome to the app wiki!
 
 ### my app
 
-[perfect](www.news.cn)
+[perfect](perfect)
 
 * 1
 * 2
